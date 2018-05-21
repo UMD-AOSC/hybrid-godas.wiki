@@ -53,7 +53,9 @@ ln -s /lustre/f1/unswept/ncep/Travis.Sluka/hybrid-godas-DATA/* DATA/
 ```
 
 ## Running a short cycling experiment
-The following will get you running a short cycling experiment with data assimilation using the default settings. Initialize a new experiment directory by running from the root directory:
+The following will get you running a short cycling experiment with data assimilation using the default settings. Note: **this will start your experiments using Levitus T/S climatology.** 
+
+Initialize a new experiment directory by running from the root directory:
 
 ```bash
 ./run/init_cycle.sh DATA/exp1
